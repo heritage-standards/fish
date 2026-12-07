@@ -4,6 +4,9 @@
   "description": "A rebuild of the Heritage Standards website using Gatsby 5",
   "version": "0.1.0",
   "author": "Daniel Pett <daniel.pett@historicengland.org.uk>",
+  "engines": {
+    "node": ">=20.19.0 <26"
+  },
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^7.2.0",
     "@fortawesome/free-regular-svg-icons": "^7.2.0",
@@ -28,7 +31,7 @@
     "gatsby-remark-classes": "^1.0.2",
     "gatsby-remark-embed-youtube": "^0.0.7",
     "gatsby-remark-images": "^7.16.0",
-    "gatsby-remark-images-remote": "github:portableant/gatsby-remark-images-remote",
+    "gatsby-remark-images-remote": "^3.0.0",
     "gatsby-source-filesystem": "^5.16.0",
     "gatsby-transformer-json": "^5.16.0",
     "gatsby-transformer-remark": "^6.16.0",
@@ -37,7 +40,7 @@
     "graphql": "^16.14.2",
     "http-cache-semantics": "^4.2.0",
     "lodash": "^4.18.1",
-    "multer": "^2.1.1",
+    "multer": "^2.3.0",
     "path": "^0.12.7",
     "prop-types": "^15.8.1",
     "react": "^18.3.1",
@@ -77,6 +80,7 @@
     "path-to-regexp": "^0.1.12",
     "postcss": "^8.5.6",
     "phin": "^3.7.1",
+    "sharp": "^0.34.5",
     "tar-fs": ">=3.1.1",
     "tmp": ">=0.2.4",
     "xml2js": ">=0.5.0"
