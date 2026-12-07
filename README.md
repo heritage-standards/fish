@@ -262,24 +262,22 @@ Testing and building for this system is pretty easy, just follow the instruction
 
 ### :wrench: Development
 
-To run this system locally for development, you will need to have [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) & [NodeJS](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) installed (v18.10.0 - use NVM to install multiple node versions if you need to) and npm.
+To run this system locally for development, you will need to have [Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and [Node.js](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) 22.x installed (use NVM to install multiple Node.js versions if needed), along with npm.
 
 Once you have that, you can run the following commands:
 
 ```shell
-npm install -g gatsby-cli
 git clone https://github.com/heritage-standards/fish/
 cd fish
-npm install
-gatsby develop
+npm ci
+npm run develop
 ```
 This does the following line by line:
 
-1. Installs Gatsby globally on your system
-2. Clones the repository and site code to your machine
-3. Changes the directory into the fish source code
-4. Installs all the code
-5. Runs a local version of the website in development mode. 
+1. Clones the repository and site code to your machine
+2. Changes the directory into the fish source code
+3. Installs the dependencies locked for this project
+4. Runs a local version of the website in development mode.
 
 This will then run the application on the default port [http://localhost:8000](http://localhost:8000) and
 also give you access to the [graphql](https://graphql.org) explorer on [http://localhost:8000/___graphql](http://localhost:8000/___graphql)
